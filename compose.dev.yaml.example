@@ -1,0 +1,20 @@
+services:
+  discord-twitch-live-bot:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: discord-twitch-live-bot-dev
+    restart: unless-stopped
+    environment:
+      TWITCH_CLIENT_ID: "<CLIENT_ID>"
+      TWITCH_CLIENT_SECRET: "<CLIENT_SECRET>"
+      TWITCH_MONITOR_CATEGORIES: "16169,4411,118212"
+      DISCORD_WEBHOOK_URL: "<WEBHOOK_URL>"
+      DISCORD_USERNAME: "Twitch"
+      DISCORD_AVATAR_URL: "https://i.imgur.com/WpVEvel.png"
+    # POLL_INTERVAL_SECONDS: "5"
+    # STREAM_DELAY_SECONDS: "0"
+    # OFFLINE_GRACE_SECONDS: "15"
+    # EMBED_REFRESH_SECONDS: "60"
+    volumes:
+      - ./data:/data

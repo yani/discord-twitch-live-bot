@@ -1,0 +1,22 @@
+{
+    "name": "yani/discord-twitch-live-bot",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "Yani\\DiscordTwitchLiveBot\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Yani",
+            "email": "yani@protonmail.com"
+        }
+    ],
+    "require": {
+        "php": "^8.5",
+        "ext-curl": "*",
+        "ext-mbstring": "*",
+        "ext-pcntl": "*",
+        "guzzlehttp/guzzle": "^7.9"
+    }
+}
